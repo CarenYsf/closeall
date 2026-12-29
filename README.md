@@ -1,16 +1,16 @@
 # CloseAll
 
-**Press Ctrl+W to close every open app on Windows.**
+**Press Ctrl+Q to close every open app on Windows.**
 
 A tiny program that waits in the background. Press the shortcut and every open window is asked to close, as if you had clicked each X yourself.
 
-> **This replaces the usual Ctrl+W.** While CloseAll is running, Ctrl+W no longer closes a single browser tab: it closes everything. If you use Ctrl+W for tabs, [pick another shortcut](#change-the-shortcut).
+> **Some apps already use Ctrl+Q**, usually to quit that one app. While CloseAll is running, Ctrl+Q closes everything instead. If that gets in your way, [pick another shortcut](#change-the-shortcut).
 
 ## Download
 
 1. Download **CloseAll.zip** from the [latest release](https://github.com/CarenYsf/closeall/releases/latest).
 2. Extract it to a folder you'll keep.
-3. Open `CloseAll.exe`. No window appears, but Ctrl+W now works.
+3. Open `CloseAll.exe`. No window appears, but Ctrl+Q now works.
 
 There is nothing to install. CloseAll needs Windows 11, or Windows 10 with .NET Framework 4.8.
 
@@ -41,10 +41,10 @@ Edit these two lines near the top of `CloseAll.cs`, then double-click `Build.cmd
 
 ```csharp
 const uint Modifiers = 2;
-const Keys Key = Keys.W;
+const Keys Key = Keys.Q;
 ```
 
-For `Modifiers`, add up the keys you want: Alt = 1, Ctrl = 2, Shift = 4. For example, Ctrl+Shift+Q is `6` and `Keys.Q`.
+For `Modifiers`, add up the keys you want: Alt = 1, Ctrl = 2, Shift = 4. For example, Ctrl+Shift+X is `6` and `Keys.X`.
 
 ## Build it yourself
 

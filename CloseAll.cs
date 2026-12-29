@@ -1,4 +1,4 @@
-// CloseAll: press Ctrl+W anywhere to close every open app window.
+// CloseAll: press Ctrl+Q anywhere to close every open app window.
 // Each window is asked to close, exactly like clicking its X, so apps with
 // unsaved work still show their "Save?" question. Nothing is force-killed.
 //
@@ -20,7 +20,7 @@ static class CloseAll
     // ---- The shortcut. To change it, edit these two lines and run Build.cmd. ----
     // Modifiers: Alt = 1, Ctrl = 2, Shift = 4 (add them up, so Ctrl+Shift = 6)
     const uint Modifiers = 2;
-    const Keys Key = Keys.W;
+    const Keys Key = Keys.Q;
 
     const uint NoRepeat = 0x4000;
     const int WM_CLOSE = 0x0010, WM_HOTKEY = 0x0312;
